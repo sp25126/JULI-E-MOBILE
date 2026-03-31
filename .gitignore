@@ -1,0 +1,37 @@
+# Android Gradle
+.gradle/
+build/
+app/build/
+*.iml
+local.properties
+.idea/
+.navigation/
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# Keystore
+*.jks
+*.keystore
+keystore.properties
+
+# Machine Learning / AI Models (Too large for Git)
+*.gguf
+*.bin
+app/src/main/assets/vosk-model*/
+
+# Secrets & Environment
+.env*
+google-services.json
+secrets.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash logs
+*.hprof
+
+# Git LFS
+*.onnx

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JULI-E</string>
+    <string name="accessibility_service_description" formatted="false">
+        JULI-E uses Accessibility Service to help users with motor 
+        impairments control apps by voice. It can read screen content 
+        and perform actions on your behalf only when you issue voice 
+        commands.
+    </string>
+</resources>
