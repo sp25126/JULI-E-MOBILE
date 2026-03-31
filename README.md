@@ -29,8 +29,8 @@ See [docs/data-flow.md](docs/data-flow.md) for the full system data flow.
 
 ### Installation
 ```bash
-git clone https://github.com/juliE-assistant/juli-e.git
-cd juli-e
+git clone https://github.com/sp25126/JULI-E-MOBILE.git
+cd JULI-E-MOBILE
 
 # Download model assets (TinyLlama GGUF + VOSK model)
 bash models/download_models.sh
